@@ -13,6 +13,7 @@ st.title('Interactive Data Analysis with Langchain and Groq')
 
 # Securely input GROQ API Key
 groq_api_key = st.sidebar.text_input('Groq API Key', type='password')
+st.sidebar.link_button("Get a Groq API Key", "https://console.groq.com/keys")
 
 # Set the API key in environment variables if provided
 if groq_api_key:
